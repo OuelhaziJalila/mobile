@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">BudgetMaster</string>
+
+    <string-array name="categories">
+        <item>Salary</item>
+        <item>Bonus</item>
+        <item>Food</item>
+        <item>Transportation</item>
+        <item>Bills</item>
+        <item>Shopping</item>
+        <item>Investments</item>
+        <item>Objectives</item>
+    </string-array>
+</resources>

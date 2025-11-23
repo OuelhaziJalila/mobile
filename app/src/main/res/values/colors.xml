@@ -1,0 +1,12 @@
+<resources>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1A1A1A</color>
+
+    <!-- EXACTEMENT comme ta capture -->
+    <color name="headerDark">#0C6E6E</color>
+    <color name="blockLightGreen">#C7E3DD</color>
+    <color name="inputWhite">#FFFFFF</color>
+    <color name="buttonGreen">#0C6E6E</color>
+
+</resources>
